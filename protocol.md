@@ -21,7 +21,7 @@ For financial outcomes, assess a system-level longitudinal model with year inter
 
 Distinguish baseline diversification from size, ownership, market concentration, and vertical integration. Assess whether broad portfolios are associated with smoother strain when local outbreaks peak at different times. This mechanism test would require a documented source for local burden and a separate audit of geographic alignment. Record how government relief enters each financial comparison and account for fiscal-year timing, changes in membership, and selective reporting. Interpret estimates as associations.
 
-Confirm the human lead, document a focused related-work search, and agree on cohort definitions, measures, and eligibility rules before preregistering or estimating outcome models. The literature gap and feasibility conclusions in the supplied scoping report remain preliminary.
+Document a focused related-work search and agree with the human lead on cohort definitions, measures, and eligibility rules before preregistering or estimating outcome models. The literature gap and feasibility conclusions in the supplied scoping report remain preliminary.
 
 ## Dated changes
 

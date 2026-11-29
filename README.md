@@ -4,8 +4,10 @@
 
 Among U.S. multi-hospital systems, was greater pre-pandemic portfolio diversification associated with smaller financial and operational shocks during COVID-19 or faster recovery?
 
+- **OSRI project ID** · OSRI-0003
+- **Human lead** · [Cole / @ajhcs](https://github.com/ajhcs)
 - **Research areas** · Healthcare, Economics, and Informatics
-- **Stage** · Planning. The human lead and feasibility scope await confirmation.
+- **Stage** · Planning. The feasibility scope awaits review.
 
 ## Initial scope
 
